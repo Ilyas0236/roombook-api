@@ -12,4 +12,4 @@ sur le même créneau, ni au-delà de sa capacité.
 
     java -jar target/roombook-api-1.0.0-SNAPSHOT.jar
 
-Pipeline CI/CD avec Azure Pipelines.
+Pipeline CI/CD avec Azure Pipelines.Test du cache
